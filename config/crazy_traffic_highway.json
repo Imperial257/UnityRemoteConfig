@@ -45,8 +45,10 @@
     "extra_screen_ads": 1,
 	"splash_extrascreens": 1,
     "splash_ads_excessive": 1,
-	"show_mp_chat": 0,
+	  "show_mp_chat": 1,
 	  "load_extra_interstitials": 2,
+	  "mp_bot_ram_mb": "1000,3000",
+	  "mp_bot_counts": "2,2,5",
 	  
     "enable_ads": 1,
 	"appopen_in_splash": 0,
