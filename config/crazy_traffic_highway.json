@@ -21,7 +21,7 @@
 	  "mp_bot_ram_mb": "3000,6000",
 	  "mp_bot_counts": "2,2,5",
 	   "reward_ad_flow":0,
-	  "enableadsaftertutorial":0,
+	  "enableadsaftertutorial":1,
 	  
     "enable_ads": 1,
 	"appopen_in_splash": 1,
